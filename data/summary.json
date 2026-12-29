@@ -1,0 +1,93 @@
+{
+  "dataset": "us-farmers-markets-open-data",
+  "version": "2026.12.29",
+  "generated_at": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "homepage": "https://farmersmarketsamerica.com/",
+  "methodology_url": "https://farmersmarketsamerica.com/methodology",
+  "snap_guide_url": "https://farmersmarketsamerica.com/snap-ebt",
+  "counts": {
+    "published_markets": 7405,
+    "verified_schedules": 3617,
+    "snap_ebt_markets": 2182,
+    "year_round_markets": 584,
+    "states_and_territories": 52,
+    "snap_state_programs_cataloged": 40
+  },
+  "files": {
+    "data/us-farmers-markets.csv": {
+      "bytes": 3703506,
+      "sha256": "7380aa66ec1f9a5fb6865896f7a34c2f6fee06e8d2deeaf5b2d363c0168f7a58"
+    },
+    "data/us-farmers-markets.geojson": {
+      "bytes": 6369382,
+      "sha256": "b87d884c092dced2edd4dd9389b5df451bc7a819da9375d82fb2d2d61a4bf94e"
+    },
+    "data/snap-state-programs.json": {
+      "bytes": 42346,
+      "sha256": "7c0fcc74a32a8a178c1781bf85e0de59365163236ce16fabbc2ac305c3ec52f5"
+    }
+  },
+  "top_states": [
+    [
+      "NY",
+      762
+    ],
+    [
+      "CA",
+      604
+    ],
+    [
+      "PA",
+      367
+    ],
+    [
+      "IL",
+      351
+    ],
+    [
+      "MN",
+      339
+    ],
+    [
+      "MI",
+      306
+    ],
+    [
+      "WI",
+      296
+    ],
+    [
+      "VA",
+      289
+    ],
+    [
+      "MA",
+      251
+    ],
+    [
+      "GA",
+      210
+    ],
+    [
+      "OH",
+      209
+    ],
+    [
+      "FL",
+      208
+    ],
+    [
+      "IA",
+      185
+    ],
+    [
+      "MO",
+      183
+    ],
+    [
+      "NC",
+      180
+    ]
+  ]
+}

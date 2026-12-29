@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+type: dataset
+title: "The Farmer's Market America — U.S. Farmers Markets & SNAP/EBT Open Dataset"
+version: "2026.12.29"
+date-released: "2026-12-29"
+authors:
+  - name: "NexoShape"
+    website: "https://nexoshape.tech"
+url: "https://farmersmarketsamerica.com/methodology"
+repository-code: "https://github.com/Film3dMaker/us-farmers-markets-open-data"
+license: "CC-BY-4.0"
+keywords:
+  - farmers markets
+  - United States
+  - USDA
+  - SNAP
+  - EBT
+  - food access
+  - open data
+  - GeoJSON
+abstract: >-
+  Audited open dataset of 7,405 geocoded U.S. farmers markets across 52 states and
+  territories (3,617 with source-verified operating schedules, 2,182 accepting SNAP/EBT,
+  and 584 year-round), paired with a verified catalog of 40 state SNAP nutrition
+  incentive programs.

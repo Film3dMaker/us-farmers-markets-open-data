@@ -1,0 +1,64 @@
+{
+  "profile": "data-package",
+  "name": "us-farmers-markets-open-data",
+  "title": "The Farmer's Market America — U.S. Farmers Markets & SNAP/EBT Open Dataset",
+  "version": "2026.12.29",
+  "homepage": "https://farmersmarketsamerica.com/methodology",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "NexoShape",
+      "role": "publisher",
+      "path": "https://nexoshape.tech"
+    }
+  ],
+  "keywords": [
+    "farmers-markets",
+    "united-states",
+    "usda",
+    "snap-ebt",
+    "food-access",
+    "open-data",
+    "geojson"
+  ],
+  "resources": [
+    {
+      "name": "us-farmers-markets-csv",
+      "path": "data/us-farmers-markets.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "7,405 geocoded U.S. farmers markets across 52 states and territories with schedule verification status, seasonality, SNAP/EBT flags, and official source provenance."
+    },
+    {
+      "name": "us-farmers-markets-geojson",
+      "path": "data/us-farmers-markets.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "description": "RFC 7946 GeoJSON FeatureCollection of 7,405 U.S. farmers markets."
+    },
+    {
+      "name": "snap-state-programs",
+      "path": "data/snap-state-programs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "description": "Verified catalog of 40 U.S. state SNAP/EBT matching programs with official .gov/.org URLs and status notices."
+    },
+    {
+      "name": "summary",
+      "path": "data/summary.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "description": "Aggregate counts and SHA-256 checksums for the release."
+    }
+  ]
+}
