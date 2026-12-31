@@ -1,5 +1,6 @@
 # U.S. Farmers Markets & SNAP/EBT Open Dataset (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837904.svg)](https://doi.org/10.5281/zenodo.25837904)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Interactive Map](https://img.shields.io/badge/Live_Directory-farmersmarketsamerica.com-1b4332)](https://farmersmarketsamerica.com/)
 
@@ -10,6 +11,9 @@ An audited, geocoded open dataset of **7,403 U.S. farmers markets** across **50 
 - **SNAP/EBT & State Incentive Programs:** [https://farmersmarketsamerica.com/snap-ebt](https://farmersmarketsamerica.com/snap-ebt)
 - **Year-Round & Winter Markets:** [https://farmersmarketsamerica.com/winter-markets](https://farmersmarketsamerica.com/winter-markets)
 - **ZIP & Radius Locator:** [https://farmersmarketsamerica.com/near-me](https://farmersmarketsamerica.com/near-me)
+- **Zenodo Archival DOI:** [https://doi.org/10.5281/zenodo.25837904](https://doi.org/10.5281/zenodo.25837904)
+- **Kaggle Dataset:** [https://www.kaggle.com/datasets/nexoshape/us-farmers-markets-and-snap-ebt-2026](https://www.kaggle.com/datasets/nexoshape/us-farmers-markets-and-snap-ebt-2026)
+- **Hugging Face Dataset:** [https://huggingface.co/datasets/film3dmaker/us-farmers-markets-open-data](https://huggingface.co/datasets/film3dmaker/us-farmers-markets-open-data)
 
 ---
 
@@ -99,6 +103,6 @@ This compiled dataset is released under the **Creative Commons Attribution 4.0 I
 
 If you use this dataset in research, journalism, civic apps, or visualizations, please attribute:
 
-> NexoShape (2026). *Farmers Markets America — U.S. Farmers Markets & SNAP/EBT Open Dataset (v2026.12.31)*. Available at https://farmersmarketsamerica.com/methodology
+> NexoShape (2026). *Farmers Markets America — U.S. Farmers Markets & SNAP/EBT Open Dataset (v1.0.0)*. Zenodo. https://doi.org/10.5281/zenodo.25837904 · Live directory: https://farmersmarketsamerica.com/methodology
 
 Corrections or market updates can be submitted directly at [https://farmersmarketsamerica.com/contact](https://farmersmarketsamerica.com/contact).
