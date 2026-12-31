@@ -1,27 +1,27 @@
 {
   "dataset": "us-farmers-markets-open-data",
-  "version": "2026.12.29",
-  "generated_at": "2026-12-29",
+  "version": "2026.12.31",
+  "generated_at": "2026-12-31",
   "license": "CC-BY-4.0",
   "homepage": "https://farmersmarketsamerica.com/",
   "methodology_url": "https://farmersmarketsamerica.com/methodology",
   "snap_guide_url": "https://farmersmarketsamerica.com/snap-ebt",
   "counts": {
-    "published_markets": 7405,
-    "verified_schedules": 3617,
-    "snap_ebt_markets": 2182,
+    "published_markets": 7403,
+    "verified_schedules": 3615,
+    "snap_ebt_markets": 2202,
     "year_round_markets": 584,
     "states_and_territories": 52,
     "snap_state_programs_cataloged": 40
   },
   "files": {
     "data/us-farmers-markets.csv": {
-      "bytes": 3703506,
-      "sha256": "7380aa66ec1f9a5fb6865896f7a34c2f6fee06e8d2deeaf5b2d363c0168f7a58"
+      "bytes": 3731181,
+      "sha256": "1a499938fc7adba842447438f3ef3e0130e222ba48be89804a99bdb85ad0e844"
     },
     "data/us-farmers-markets.geojson": {
-      "bytes": 6369382,
-      "sha256": "b87d884c092dced2edd4dd9389b5df451bc7a819da9375d82fb2d2d61a4bf94e"
+      "bytes": 6399664,
+      "sha256": "f767a286983754728912b833a29ce8590150b9847bf6d67f48fd9236d4bab442"
     },
     "data/snap-state-programs.json": {
       "bytes": 42346,
@@ -63,7 +63,7 @@
     ],
     [
       "MA",
-      251
+      250
     ],
     [
       "GA",
@@ -75,7 +75,7 @@
     ],
     [
       "FL",
-      208
+      207
     ],
     [
       "IA",

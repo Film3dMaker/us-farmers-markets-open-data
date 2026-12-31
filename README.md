@@ -3,7 +3,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Interactive Map](https://img.shields.io/badge/Live_Directory-farmersmarketsamerica.com-1b4332)](https://farmersmarketsamerica.com/)
 
-An audited, geocoded open dataset of **7,405 U.S. farmers markets** across **52 states and territories**, combining USDA AMS Local Food Directories, USDA FNS SNAP Retailer Locator data, and state/municipal agriculture records — together with a curated catalog of **40 state-level SNAP/EBT nutrition incentive programs** (such as *Market Match*, *Double Up Food Bucks*, and *Fresh Access Bucks*).
+An audited, geocoded open dataset of **7,403 U.S. farmers markets** across **50 U.S. states, Washington D.C., and Puerto Rico**, combining USDA AMS Local Food Directories, USDA FNS SNAP Retailer Locator data, and state/municipal agriculture records — together with a curated catalog of **40 state-level SNAP/EBT nutrition incentive programs** (such as *Market Match*, *Double Up Food Bucks*, and *Fresh Access Bucks*).
 
 - **Interactive Map & Directory:** [https://farmersmarketsamerica.com/](https://farmersmarketsamerica.com/)
 - **Verification Methodology:** [https://farmersmarketsamerica.com/methodology](https://farmersmarketsamerica.com/methodology)
@@ -13,14 +13,14 @@ An audited, geocoded open dataset of **7,405 U.S. farmers markets** across **52 
 
 ---
 
-## Dataset Snapshot (`v2026.12.29`)
+## Dataset Snapshot (`v2026.12.31`)
 
 | Metric | Count |
 |---|---:|
-| Published geocoded U.S. farmers markets | **7,405** |
-| States & territories covered | **52** |
-| Markets with source-verified operating schedules | **3,617** |
-| Markets accepting SNAP / EBT | **2,182** |
+| Published geocoded U.S. farmers markets | **7,403** |
+| Jurisdictions covered (50 U.S. states + D.C. + PR) | **52** |
+| Markets with source-verified operating schedules | **3,615** |
+| Markets accepting SNAP / EBT | **2,202** |
 | Verified year-round markets | **584** |
 | Cataloged state SNAP matching programs (`.gov`/`.org` sources) | **40** |
 
@@ -32,7 +32,7 @@ An audited, geocoded open dataset of **7,405 U.S. farmers markets** across **52 
 
 | File | Format | Description |
 |---|---|---|
-| `data/us-farmers-markets.csv` | CSV (UTF-8) | Flat table of all 7,405 publishable markets with coordinates, schedule status, season metadata, SNAP/EBT flags, provenance URLs, and directory links. |
+| `data/us-farmers-markets.csv` | CSV (UTF-8) | Flat table of all 7,403 publishable markets with coordinates, schedule status, season metadata, SNAP/EBT flags, provenance URLs, and directory links. |
 | `data/us-farmers-markets.geojson` | GeoJSON (RFC 7946) | Point `FeatureCollection` ready for QGIS, MapLibre GL, Leaflet, PostGIS, or GeoPandas. |
 | `data/snap-state-programs.json` | JSON | Curated registry of 40 U.S. state SNAP/EBT incentive programs (local EBT card name, administering agency, official URLs, and active/paused status notices verified Dec 2026). |
 | `data/summary.json` | JSON | Aggregate counts, top states, and SHA-256 checksums for integrity verification. |
@@ -99,6 +99,6 @@ This compiled dataset is released under the **Creative Commons Attribution 4.0 I
 
 If you use this dataset in research, journalism, civic apps, or visualizations, please attribute:
 
-> NexoShape (2026). *The Farmer's Market America — U.S. Farmers Markets & SNAP/EBT Open Dataset (v2026.12.29)*. Available at https://farmersmarketsamerica.com/methodology
+> NexoShape (2026). *Farmers Markets America — U.S. Farmers Markets & SNAP/EBT Open Dataset (v2026.12.31)*. Available at https://farmersmarketsamerica.com/methodology
 
 Corrections or market updates can be submitted directly at [https://farmersmarketsamerica.com/contact](https://farmersmarketsamerica.com/contact).
