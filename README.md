@@ -91,9 +91,13 @@ print(winter_snap[["name", "city", "state", "days", "directory_url"]].head(10))
 ## Data Sources & Provenance
 
 Primary upstream sources include:
-- **USDA Agricultural Marketing Service (AMS)** — Local Food Directories (public domain).
+- **Harvestly Markets — U.S. Farmers Markets 2026** ([Zenodo DOI 10.5281/zenodo.21501780](https://doi.org/10.5281/zenodo.21501780), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), derived from USDA AMS Local Food Directories) — base registry for 7,134 records. *Modifications by NexoShape:* U.S.-bounds geocoding QA and exclusion of unlocated records, primary-source operating schedule verification, structured seasonality months, SNAP/EBT enrichment, and merging with municipal/state open data.
+- **USDA Agricultural Marketing Service (AMS)** — Local Food Directories (U.S. Government Works, public domain).
 - **USDA Food and Nutrition Service (FNS)** — SNAP Retailer Locator (`Store_Type = 'Farmers and Markets'`, public domain).
-- **State Departments of Agriculture, municipal open-data portals, and official market websites** (cited per record in `source_url` and `schedule_source_url`).
+- **NYC Open Data / NYC Dept. of Health and Mental Hygiene (DOHMH)** — *NYC Farmers Markets* (`8vwk-6iz2`) and **New York State Dept. of Agriculture & Markets** (`qq4h-8p86`).
+- **State Departments of Agriculture, municipal open-data portals, and official market websites** (cited per record in `source`, `source_url`, `license`, and `schedule_source_url`).
+
+*Strict ODbL isolation:* Base map tiles (OpenFreeMap / OpenStreetMap) are used exclusively for visual rendering on the website and are never mixed into this CC BY 4.0 dataset. *No endorsement:* Independent civic compilation by NexoShape; not affiliated with or endorsed by Harvestly Markets, USDA, or any government agency.
 
 ---
 

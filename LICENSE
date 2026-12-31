@@ -12,12 +12,26 @@ You are free to:
   commercially.
 
 Under the following terms:
-- Attribution — You must give appropriate credit to "The Farmer's Market America
-  (https://farmersmarketsamerica.com/methodology)", provide a link to the
-  license, and indicate if changes were made.
+- Attribution — You must give appropriate credit to "Farmers Markets America —
+  NexoShape (https://farmersmarketsamerica.com/methodology)", provide a link to
+  the license, and indicate if changes were made.
 
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 
-Upstream public-domain records from USDA AMS and USDA FNS remain in the public
-domain in the United States. Individual source provenance is preserved in each
-record's `source` and `source_url` fields.
+Upstream Attribution & Notice of Modifications (CC BY 4.0 Section 3(a)):
+- Base registry (7,134 records): Derived from "U.S. Farmers Markets 2026" by
+  Harvestly Markets (https://doi.org/10.5281/zenodo.21501780), licensed under
+  CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), itself derived from
+  USDA AMS Local Food Directories (U.S. Government Works, public domain).
+  Modifications made by NexoShape include geocoding QA and U.S.-bounds
+  filtering, schedule verification against primary agency/market sources,
+  structured seasonality normalization, SNAP/EBT enrichment, and merging with
+  official state and municipal datasets.
+- Public-domain / official agency datasets: USDA AMS Local Food Directories,
+  USDA FNS SNAP Retailer Locator (U.S. Government Works, public domain under
+  17 U.S.C. § 105), NYC Open Data / DOHMH (`8vwk-6iz2`), NYS Dept. of
+  Agriculture & Markets (`qq4h-8p86`), and other state/municipal agencies cited
+  per record in `source`, `source_url`, and `license`.
+- No Endorsement: This compilation is an independent civic-data project by
+  NexoShape and is not endorsed, sponsored, or affiliated with Harvestly
+  Markets, USDA, the City of New York, or any state/municipal agency.
