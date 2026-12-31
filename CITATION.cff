@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it using the metadata below."
 type: dataset
 title: "Farmers Markets America — U.S. Farmers Markets & SNAP/EBT Open Dataset"
-version: "2026.12.31"
+version: "1.0.0"
 date-released: "2026-12-31"
 authors:
   - name: "NexoShape"
